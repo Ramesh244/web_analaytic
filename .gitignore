@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Environment files
+.env
+backend/.env
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+node_modules/
+
+frontend/node_modules/
+
+frontend/.next/
+
+node_modules/
+
+frontend/node_modules/
+
+frontend/.next/
+
+node_modules/
+
+frontend/node_modules/
+
+frontend/.next/
